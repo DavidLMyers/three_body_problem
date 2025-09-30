@@ -1,0 +1,3 @@
+This code is supposed to proide a visual of three bodies interacting with each other with varying masses
+
+It starts with a 2d black screen that allows one to put down as many dots that have the parameters radius, mass or ector adjusted
